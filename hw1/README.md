@@ -14,4 +14,4 @@
 
 Приложение также доступно по ссылке
 
-==https://hsemlhomeworks-erzxplrhebdfgkqz5z59bk.streamlit.app/==
+https://hsemlhomeworks-erzxplrhebdfgkqz5z59bk.streamlit.app
